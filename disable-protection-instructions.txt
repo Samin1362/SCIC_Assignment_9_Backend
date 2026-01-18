@@ -1,0 +1,27 @@
+===========================================
+HOW TO DISABLE VERCEL PROTECTION
+===========================================
+
+Option 1: Using Vercel Dashboard (EASIEST)
+-------------------------------------------
+1. Visit: https://vercel.com/samin-israks-projects/scic-assignment-9
+2. Click "Settings" in the top navigation
+3. Click "Deployment Protection" in the left sidebar
+4. Under "Vercel Authentication", click "Edit"
+5. Select "Disabled" or "Standard Protection"
+6. Click "Save"
+
+Option 2: Using Vercel CLI
+---------------------------
+Run these commands in your backend directory:
+
+# View current protection settings
+vercel project ls
+
+# Disable protection (if the command exists)
+vercel project settings --protection-bypass=off
+
+===========================================
+After disabling, test the API:
+curl https://scic-assignment-9-8nt0b9nkn-samin-israks-projects.vercel.app/api/items
+===========================================

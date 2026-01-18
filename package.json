@@ -1,0 +1,23 @@
+{
+  "name": "scic_backend_assignment_9",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["express", "mongodb", "api", "itemhub", "ecommerce"],
+  "author": "",
+  "license": "ISC",
+  "description": "ItemHub Backend API - Express.js server with MongoDB for e-commerce marketplace",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongodb": "^7.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
